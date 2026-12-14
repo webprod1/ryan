@@ -674,3 +674,8 @@ img.front-cover-crop{aspect-ratio:582 / 888;object-fit:cover!important;object-po
 .video-card:hover .text-link span{transform:translate(4px,-4px)}
 }
 @media(prefers-reduced-motion:reduce){.video-player,.video-caption h3,.video-caption .text-link span{transition:none}.video-card:hover .video-player,.video-card:hover .text-link span{transform:none}}
+
+.edition-options{display:grid;gap:18px;margin:26px 0 30px}
+.edition-option{border:1px solid #75837a70;padding:22px}
+.edition-option h3{font-size:32px;margin-bottom:18px}
+.edition-option .button{width:100%;justify-content:space-between}
